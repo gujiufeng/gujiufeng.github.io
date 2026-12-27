@@ -3,96 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Olivia I. Tian</title>
-
-  <style>
-    /* === General Page Setup === */
-    body {
-      background-image: url("images/background.jpg");
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      background-attachment: fixed;
-      background-color: #255;
-      font-family: "Arial", sans-serif;
-      font-weight: bold;
-      margin: 0;
-    }
-
-    /* === Top Bar === */
-    .navbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      background-color: black;   /* black background */
-      display: flex;
-      justify-content: flex-start; /* links to the left */
-      align-items: center;
-      padding: 15px 30px;
-      box-sizing: border-box;
-      z-index: 100;
-      color: white;
-      gap: 20px;  /* 👈 space between flex items */
-    }
-
-    .navbar a {
-      color: white;               /* white text */
-      text-decoration: none;
-      margin-left: 30px;
-      font-size: 20px;
-      transition: color 0.3s;
-    }
-
-    .navbar a:hover {
-      color: #ffcc00; /* highlight color on hover */
-    }
-
-    /* === Intro Section (name + button) === */
-    .intro {
-      padding-top: 40vh; /* moves section down below navbar */
-      padding-left: 7vh;
-    }
-
-    h1 {
-      color: black;
-      font-size: 80px;
-      margin: 0;
-    }
-
-    /* === About Me Button === */
-    .about-button {
-      display: inline-block;
-      background-color: black;
-      color: white;
-      padding: 28px 28px;
-      border-radius: 20px;
-      text-decoration: none;
-      font-size: 30px;
-      margin-top: 10px;
-      transition: background-color 0.3s, transform 0.2s;
-    }
-
-    .about-button:hover {
-      background-color: #333;
-      transform: scale(1.05);
-    }
-  </style>
+  <meta name="description" content="Olivia I. Tian — game artist, designer and developer. Art works, game projects and visual storytelling.">
+  <title>Home | Olivia I. Tian</title>
+  <style>html, body { background-color: #fff; }</style>
+  <link rel="stylesheet" href="styles.css?v=20261226221159">
+  <script src="home.js?v=20261226221159" defer></script>
+  
 </head>
-
-<body>
-
-  <!-- 🌐 Top Navigation Bar -->
-  <div class="navbar">
-    <a href="index.html">HOME</a>    
-    <a href="portfolio.html">PORTFOLIO</a>
-  </div>
-
-  <!-- ✨ Main Section -->
-  <div class="intro">
-    <h1>Olivia I. Tian</h1>
-    <a href="aboutMe.html" class="about-button">About Me</a>
-  </div>
-
+<body class="home-page">
+  <header class="navbar">
+    <a class="home-link" href="index.html" aria-label="Home" title="Home"><img src="images/home-icon.png" alt="" width="96" height="64"></a>
+  </header>
+  <main class="home-hero">
+    <h1 class="home-name">Olivia I. Tian</h1>
+    <nav class="home-menu" aria-label="Explore my work">
+      <div class="menu-item" style="--delay: 0.15s"><a class="title-link" href="artworks.html"><span class="title-text">GALLERY <span class="title-arrow" aria-hidden="true">&gt;</span></span><span class="title-shadow" aria-hidden="true">GALLERY <span class="title-arrow">&gt;</span></span></a></div>
+      <div class="menu-item" style="--delay: 0.35s"><a class="title-link" href="gameProjects.html"><span class="title-text">GAMES <span class="title-arrow" aria-hidden="true">&gt;</span></span><span class="title-shadow" aria-hidden="true">GAMES <span class="title-arrow">&gt;</span></span></a></div>
+      <div class="menu-item" style="--delay: 0.55s"><a class="title-link" href="aboutMe.html"><span class="title-text">ABOUT ME <span class="title-arrow" aria-hidden="true">&gt;</span></span><span class="title-shadow" aria-hidden="true">ABOUT ME <span class="title-arrow">&gt;</span></span></a></div>
+    </nav>
+  </main>
 </body>
 </html>

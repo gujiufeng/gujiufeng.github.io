@@ -1,0 +1,135 @@
+[
+  {
+    "category": "3D ART",
+    "source": "paintings/portfolio/3D_art/01.jpg",
+    "preview": "images/gallery-previews/3d-art/01.jpg",
+    "width": 524,
+    "height": 420
+  },
+  {
+    "category": "3D ART",
+    "source": "paintings/portfolio/3D_art/02.jpg",
+    "preview": "images/gallery-previews/3d-art/02.jpg",
+    "width": 549,
+    "height": 420
+  },
+  {
+    "category": "3D ART",
+    "source": "paintings/portfolio/3D_art/03.jpg",
+    "preview": "images/gallery-previews/3d-art/03.jpg",
+    "width": 600,
+    "height": 338
+  },
+  {
+    "category": "3D ART",
+    "source": "paintings/portfolio/3D_art/04.jpg",
+    "preview": "images/gallery-previews/3d-art/04.jpg",
+    "width": 542,
+    "height": 420
+  },
+  {
+    "category": "CHARACTER ART",
+    "source": "paintings/portfolio/character_art/character_design_01/01.jpg",
+    "preview": "images/gallery-previews/character-art/character_design_01-01.jpg",
+    "width": 560,
+    "height": 420
+  },
+  {
+    "category": "CHARACTER ART",
+    "source": "paintings/portfolio/character_art/love_mission_404/01.jpg",
+    "preview": "images/gallery-previews/character-art/love_mission_404-01.jpg",
+    "width": 527,
+    "height": 420
+  },
+  {
+    "category": "CHARACTER ART",
+    "source": "paintings/portfolio/character_art/other/01.jpg",
+    "preview": "images/gallery-previews/character-art/other-01.jpg",
+    "width": 302,
+    "height": 420
+  },
+  {
+    "category": "CHARACTER ART",
+    "source": "paintings/portfolio/character_art/portray_01/01.jpg",
+    "preview": "images/gallery-previews/character-art/portray_01-01.jpg",
+    "width": 420,
+    "height": 420
+  },
+  {
+    "category": "CHARACTER ART",
+    "source": "paintings/portfolio/character_art/character_design_01/02.jpg",
+    "preview": "images/gallery-previews/character-art/character_design_01-02.jpg",
+    "width": 560,
+    "height": 420
+  },
+  {
+    "category": "CHARACTER ART",
+    "source": "paintings/portfolio/character_art/other/02.jpg",
+    "preview": "images/gallery-previews/character-art/other-02.jpg",
+    "width": 420,
+    "height": 420
+  },
+  {
+    "category": "ILLUSTRATIONS",
+    "source": "paintings/portfolio/illustrations/commisions/01.jpg",
+    "preview": "images/gallery-previews/illustrations/commisions-01.jpg",
+    "width": 574,
+    "height": 420
+  },
+  {
+    "category": "ILLUSTRATIONS",
+    "source": "paintings/portfolio/illustrations/personal_work_01/01.jpg",
+    "preview": "images/gallery-previews/illustrations/personal_work_01-01.jpg",
+    "width": 384,
+    "height": 420
+  },
+  {
+    "category": "ILLUSTRATIONS",
+    "source": "paintings/portfolio/illustrations/commisions/02.jpg",
+    "preview": "images/gallery-previews/illustrations/commisions-02.jpg",
+    "width": 352,
+    "height": 420
+  },
+  {
+    "category": "ILLUSTRATIONS",
+    "source": "paintings/portfolio/illustrations/personal_work_01/02.jpg",
+    "preview": "images/gallery-previews/illustrations/personal_work_01-02.jpg",
+    "width": 277,
+    "height": 420
+  },
+  {
+    "category": "ILLUSTRATIONS",
+    "source": "paintings/portfolio/illustrations/commisions/03.jpg",
+    "preview": "images/gallery-previews/illustrations/commisions-03.jpg",
+    "width": 600,
+    "height": 332
+  },
+  {
+    "category": "ILLUSTRATIONS",
+    "source": "paintings/portfolio/illustrations/personal_work_01/03.jpg",
+    "preview": "images/gallery-previews/illustrations/personal_work_01-03.jpg",
+    "width": 373,
+    "height": 420
+  },
+  {
+    "category": "ENVIRONMENT ART",
+    "source": "paintings/portfolio/environment_art/01.jpg",
+    "preview": "images/gallery-previews/environment-art/01.jpg",
+    "width": 600,
+    "height": 263
+  },
+  {
+    "category": "ENVIRONMENT ART",
+    "source": "paintings/portfolio/environment_art/02.jpg",
+    "preview": "images/gallery-previews/environment-art/02.jpg",
+    "width": 600,
+    "height": 280
+  },
+  {
+    "category": "ENVIRONMENT ART",
+    "source": "paintings/portfolio/environment_art/03.jpg",
+    "preview": "images/gallery-previews/environment-art/03.jpg",
+    "width": 600,
+    "height": 359
+  }
+]
