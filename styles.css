@@ -38,6 +38,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #476b98; outline-offs
 .inner-page { padding-top: var(--nav-height); background: #fff url("images/background2.jpg?v=20261226222146") center / cover fixed no-repeat; }
 .page-content { max-width: 1440px; margin: 0 auto; padding: 64px clamp(20px, 5vw, 80px) 100px; }
 .page-title { font-size: clamp(36px, 5vw, 56px); text-align: center; margin: 0 0 44px; }
+.animated-page-title { font-size: clamp(40px, 4.4vw, 64px); font-weight: 900; line-height: 1.18; }
 .art-categories { display: flex; justify-content: center; flex-wrap: wrap; gap: 18px 32px; margin-bottom: 64px; }
 .art-categories a { text-underline-offset: 6px; font-size: 18px; }
 .art-section { margin-bottom: 64px; scroll-margin-top: 24px; }

@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Gallery of artwork by Olivia I. Tian.">
   <title>ENVIRONMENT ART | Olivia I. Tian</title>
-  <link rel="stylesheet" href="styles.css?v=20261226222146">
-  <link rel="stylesheet" href="gallery.css?v=20261226222146">
-  <script src="home.js?v=20261226221159" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261226223439">
+  <link rel="stylesheet" href="gallery.css?v=20261226223439">
+  <script src="home.js?v=20261226223439" defer></script>
   <script src="artworks.js?v=20261226221346" defer></script>
 </head>
 <body class="inner-page">
@@ -16,8 +16,13 @@
   </header>
   <main class="page-content gallery-detail">
     <a class="gallery-back" href="artworks.html"><span aria-hidden="true">&lt;</span> GALLERY</a>
-    <h1 class="page-title gallery-page-title fade-line" data-letter-heading>ENVIRONMENT ART</h1>
-    <div class="gallery-detail-content"><div class="gallery"><button class="artwork" type="button" data-full="paintings/portfolio/environment_art/01.jpg" aria-label="View Environment Art 01"><img src="paintings/portfolio/environment_art/01.jpg" alt="Environment Art 01" loading="lazy" decoding="async"></button><button class="artwork" type="button" data-full="paintings/portfolio/environment_art/02.jpg" aria-label="View Environment Art 02"><img src="paintings/portfolio/environment_art/02.jpg" alt="Environment Art 02" loading="lazy" decoding="async"></button><button class="artwork" type="button" data-full="paintings/portfolio/environment_art/03.jpg" aria-label="View Environment Art 03"><img src="paintings/portfolio/environment_art/03.jpg" alt="Environment Art 03" loading="lazy" decoding="async"></button></div></div>
+    <h1 class="page-title animated-page-title gallery-page-title fade-line" data-letter-heading>ENVIRONMENT ART</h1>
+    <nav class="art-categories gallery-jump-nav" aria-label="Jump to sections on this page">
+      <a href="#artwork-01">Artwork 01</a>
+      <a href="#artwork-02">Artwork 02</a>
+      <a href="#artwork-03">Artwork 03</a>
+    </nav>
+    <div class="gallery-detail-content"><div class="gallery"><button class="artwork" id="artwork-01" type="button" data-full="paintings/portfolio/environment_art/01.jpg" aria-label="View Environment Art 01"><img src="paintings/portfolio/environment_art/01.jpg" width="2704" height="1187" alt="Environment Art 01" loading="lazy" decoding="async"></button><button class="artwork" id="artwork-02" type="button" data-full="paintings/portfolio/environment_art/02.jpg" aria-label="View Environment Art 02"><img src="paintings/portfolio/environment_art/02.jpg" width="2972" height="1386" alt="Environment Art 02" loading="lazy" decoding="async"></button><button class="artwork" id="artwork-03" type="button" data-full="paintings/portfolio/environment_art/03.jpg" aria-label="View Environment Art 03"><img src="paintings/portfolio/environment_art/03.jpg" width="1943" height="1161" alt="Environment Art 03" loading="lazy" decoding="async"></button></div></div>
   </main>
   <dialog class="lightbox" aria-label="Artwork preview">
     <button class="lightbox-close" type="button" aria-label="Close artwork preview">&times;</button>
