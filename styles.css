@@ -45,9 +45,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid #476b98; outline-offs
 .art-section h2 { font-size: 32px; margin: 0 0 28px; }
 .art-section h3 { font-size: 22px; margin: 32px 0 20px; }
 .gallery { columns: 3; column-gap: 20px; }
-.artwork { display: block; width: 100%; border: 0; padding: 0; margin: 0 0 20px; background: #fff; border-radius: 8px; cursor: zoom-in; break-inside: avoid; overflow: hidden; box-shadow: 0 5px 20px #00000014; }
+.artwork { display: block; width: 100%; border: 0; padding: 0; margin: 0 0 20px; background: #fff; border-radius: 8px; cursor: zoom-in; break-inside: avoid; overflow: hidden; box-shadow: 0 5px 20px #00000014; transition: transform .25s, box-shadow .25s; }
 .artwork img { display: block; width: 100%; height: auto; transition: transform .3s; }
-.artwork:hover img { transform: scale(1.025); }
+.artwork:hover, .artwork:focus-visible { transform: translateY(-5px); box-shadow: 0 8px 28px #00000020; }
 .lightbox { position: fixed; inset: 0; width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: 64px 24px 24px; border: 0; background: rgba(0,0,0,.94); }
 .lightbox[open] { display: flex; align-items: center; justify-content: center; }
 .lightbox::backdrop { background: #000c; }
