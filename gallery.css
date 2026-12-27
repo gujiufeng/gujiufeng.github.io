@@ -3,11 +3,11 @@
 .gallery-preview-section { scroll-margin-top: 24px; margin-bottom: 36px; animation: content-rise .9s ease var(--delay) both; }
 .gallery-preview-heading { margin: 0 0 30px; }
 .gallery-preview-heading .title-link { width: fit-content; max-width: 100%; }
-.gallery-preview-strip { position: relative; display: block; overflow: hidden; overflow: clip; border: 6px solid #fff; border-radius: 24px; background: #fff; box-shadow: 0 7px 24px #00000012; touch-action: pan-y; }
+.gallery-preview-strip { position: relative; display: block; overflow: hidden; overflow: clip; border: 6px solid #fff; border-radius: 24px; background: #fff; box-shadow: 0 7px 24px #00000012; touch-action: pan-y; transition: transform .25s, box-shadow .25s; }
 .gallery-preview-strip::after { content: ""; position: absolute; inset: 0 0 0 auto; width: clamp(72px, 20%, 240px); background: linear-gradient(to right, rgba(255,255,255,0), rgba(255,255,255,.8) 65%, #fff); pointer-events: none; }
 .gallery-preview-track { display: flex; width: max-content; gap: 8px; height: clamp(130px, 12vw, 170px); }
 .gallery-preview-track img { display: block; flex: 0 0 auto; width: auto; height: 100%; object-fit: cover; border: 4px solid #fff; border-radius: 16px; background: #fff; user-select: none; }
-.gallery-preview-strip:hover { box-shadow: 0 8px 28px #00000020; }
+.gallery-preview-strip:hover { transform: translateY(-5px); box-shadow: 0 8px 28px #00000020; }
 .gallery-back { display: block; width: fit-content; margin: 0 0 32px; font-size: 15px; font-weight: 900; text-decoration: none; transition: color .25s; }
 .gallery-back:hover { color: #858585; }
 .gallery-back span { margin-right: 8px; }
