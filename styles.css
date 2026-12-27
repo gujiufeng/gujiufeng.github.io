@@ -55,7 +55,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #476b98; outline-offs
 .lightbox-close { position: absolute; top: 12px; right: 24px; background: none; border: 0; color: #fff; font-size: 42px; cursor: pointer; width: 48px; height: 48px; }
 body.preview-open { overflow: hidden; }
 .games-list { max-width: 960px; margin: 0 auto; }
-.game-card { display: flex; align-items: center; gap: 32px; margin: 0 0 28px; padding: 28px; background: rgba(255,255,255,.86); border-radius: 16px; box-shadow: 0 8px 30px #0000000d; transition: transform .25s, box-shadow .25s; }
+.game-card { display: flex; align-items: center; gap: 32px; margin: 0 0 28px; padding: 28px; background: #fff; border-radius: 16px; box-shadow: none; transition: transform .25s, box-shadow .25s; }
 .game-card:hover { transform: translateY(-5px); box-shadow: 0 8px 28px #00000020; }
 .game-cover { flex: 0 0 26%; }
 .game-cover img { display: block; width: 100%; border-radius: 12px; }

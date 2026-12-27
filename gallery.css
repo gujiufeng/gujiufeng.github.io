@@ -28,9 +28,11 @@
 .back-to-top svg { width: 22px; height: 22px; }
 .back-to-top:hover { transform: translateY(-3px); background: #444; }
 .gallery-overview .gallery-page-title { margin-bottom: 44px; }
-.gallery-jump-nav { margin-bottom: 44px; gap: 16px 28px; }
+.gallery-jump-nav { margin-bottom: 44px; gap: 16px 28px; font-weight: 400; animation: content-rise .8s ease .2s both; }
 .gallery-jump-nav a { color: #555; font-weight: 400; transition: color .2s; }
 .gallery-jump-nav a:hover, .gallery-jump-nav a:focus-visible { color: #333; }
 @media (max-width: 760px) { .gallery-jump-nav { gap: 14px 22px; margin-bottom: 40px; } }
 .gallery-detail .gallery-page-title { margin-bottom: 44px; }
 .gallery-detail-content .gallery-group-heading, .gallery-detail-content .artwork[id] { scroll-margin-top: 24px; }
+.gallery-detail-content { animation: gallery-content-in .9s ease .2s both; }
+@keyframes gallery-content-in { from { opacity: 0; } to { opacity: 1; } }
